@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm G Yashwanthi
 
-<!--
-**gyashwanthi1106-hub/gyashwanthi1106-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year engineering student at AMC Engineering College.
 
-Here are some ideas to get you started:
+## Skills
+- Python, from the basics to object-oriented programming (OOP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hackathons
+- [Smart India Hackathon 2025](https://github.com/gyashwanthi1106-hub/SIH_2025): Travel Safety
+- [Smart India Hackathon 2026](https://github.com/gyashwanthi1106-hub/SIH_2026): Heat Shield AI
+- [Crackathon 2025](https://github.com/gyashwanthi1106-hub/Crackathon_2025): Crack The Campus
+
+## Python practice
+- [Mini project 3](https://github.com/gyashwanthi1106-hub/mini_project_3)
+- [Student report card (OOP)](https://github.com/gyashwanthi1106-hub/Student_report_card_oop)
+- [Simple calculator](https://github.com/gyashwanthi1106-hub/simple_calculator)
+- [Bank account (OOP)](https://github.com/gyashwanthi1106-hub/BankAccount_oop_example)
