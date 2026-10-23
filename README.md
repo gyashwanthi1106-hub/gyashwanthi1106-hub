@@ -1,17 +1,22 @@
 # Hi, I'm G Yashwanthi
 
-3rd-year engineering student at AMC Engineering College.
+3rd-year engineering student at AMC Engineering College, learning Python and Object-Oriented Programming (OOP).
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ## Skills
 - Python, from the basics to object-oriented programming (OOP)
 
-## Hackathons
+## Projects
+- [Number Guessing Game](https://github.com/gyashwanthi1106-hub/mini_project_1): guess a random number, with hints and a guess counter
+- [3-Digit Code Game](https://github.com/gyashwanthi1106-hub/mini_project_2): crack a secret code using position hints
+- [Student Report Card Generator](https://github.com/gyashwanthi1106-hub/mini_project_3): OOP project with average, grade and pass/fail
+- [Simple Calculator](https://github.com/gyashwanthi1106-hub/simple_calculator): menu-driven calculator
+- [Bank Account: 4 Pillars of OOP](https://github.com/gyashwanthi1106-hub/BankAccount_oop_example): encapsulation, abstraction, inheritance and polymorphism
+- [python-practice](https://github.com/gyashwanthi1106-hub/python-practice): loops, basics, functions and OOP programs
+
+## Hackathons and quizzes
 - [Smart India Hackathon 2025](https://github.com/gyashwanthi1106-hub/SIH_2025): Travel Safety
 - [Smart India Hackathon 2026](https://github.com/gyashwanthi1106-hub/SIH_2026): Heat Shield AI
 - [Crackathon 2025](https://github.com/gyashwanthi1106-hub/Crackathon_2025): Crack The Campus
-
-## Python practice
-- [Mini project 3](https://github.com/gyashwanthi1106-hub/mini_project_3)
-- [Student report card (OOP)](https://github.com/gyashwanthi1106-hub/Student_report_card_oop)
-- [Simple calculator](https://github.com/gyashwanthi1106-hub/simple_calculator)
-- [Bank account (OOP)](https://github.com/gyashwanthi1106-hub/BankAccount_oop_example)
+- [QuizOff 2026](https://github.com/gyashwanthi1106-hub/QuizOff_certificate): India's Biggest AI Quiz
