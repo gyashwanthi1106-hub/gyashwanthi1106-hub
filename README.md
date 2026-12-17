@@ -20,3 +20,8 @@
 - [Smart India Hackathon 2026](https://github.com/gyashwanthi1106-hub/SIH_2026): Heat Shield AI
 - [Crackathon 2025](https://github.com/gyashwanthi1106-hub/Crackathon_2025): Crack The Campus
 - [QuizOff 2026](https://github.com/gyashwanthi1106-hub/QuizOff_certificate): India's Biggest AI Quiz
+
+## Certifications
+- **be10x AI Tools & Claude Workshop** (October 2026) — AI tools including Wispr Flow, NotebookLM, Perplexity and Claude for meeting notes, presentations, research, study notes, data analysis, coding and debugging.
+
+![be10x AI Tools & Claude Workshop Certificate](certificates/be10x-ai-tools-claude-workshop.png)
